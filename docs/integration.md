@@ -1,8 +1,5 @@
 # reCAPTCHA Spring Integration — Integrations
 
-Describes version `2.0.0-SNAPSHOT`. This page documents the
-*observed* interfaces, not presumed platform wiring.
-
 | Direction | Counterpart | Protocol | Purpose | Configuration key | Evidence path/symbol |
 |---|---|---|---|---|---|
 | consumed | Google reCAPTCHA `siteverify` (external) | HTTPS POST, form-urlencoded request, JSON response | Verify a client reCAPTCHA token | `google.recaptcha.url`, `google.recaptcha.secret` | `src/main/java/gr/athenarc/recaptcha/service/GoogleReCaptcha.java#verify` |

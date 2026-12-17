@@ -1,7 +1,5 @@
 # reCAPTCHA Spring Integration — Architecture
 
-Describes version `2.0.0-SNAPSHOT`.
-
 ## Purpose and scope
 
 **Does**
@@ -27,7 +25,7 @@ Verified in `pom.xml`:
 
 | Item | Value |
 |---|---|
-| Artefact | `gr.athenarc.recaptcha:recaptcha:2.0.0-SNAPSHOT` (jar) |
+| Artefact | `gr.athenarc.recaptcha:recaptcha` (jar) |
 | Language level | Java 17 (`maven-compiler-plugin` `release`) |
 | Spring | `spring-context`, `spring-web`, `spring-aspects` `6.2.19` |
 | Servlet API | `jakarta.servlet-api` `6.0.0`, `provided` scope |

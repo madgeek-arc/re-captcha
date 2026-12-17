@@ -7,6 +7,7 @@ There's no CI configuration. (`pom.xml`, `src/test`)
 
 | Test class | Covers |
 |---|---|
+| `annotation/EnableReCaptchaTest` | `@EnableReCaptcha` registers a `ReCaptchaService` in a Spring context |
 | `config/ReCaptchaPropertiesTest` | Startup validation: missing secret, unsupported version, threshold outside 0.0–1.0, non-positive timeouts |
 | `service/GoogleReCaptchaTest` | `GoogleReCaptcha#verify` against a `MockRestServiceServer`: v2/v3 success and failure, score threshold, missing token, hostname and action checks, `error-codes` mapping |
 

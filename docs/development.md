@@ -17,8 +17,6 @@ mvn package     # target/recaptcha-<version>.jar
 mvn install     # makes the SNAPSHOT available to local consumers
 ```
 
-Verified: `mvn package` succeeds with all tests passing (JDK 25, Maven 3).
-
 ## Trying changes in a host application
 
 1. `mvn install` in this repository.

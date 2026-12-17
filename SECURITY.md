@@ -5,8 +5,7 @@
 | Version | Supported |
 |---|---|
 | 2.x | :white_check_mark: |
-| 1.0.x (until 2.0.0 is released) | :white_check_mark: |
-| < 1.0 | :x: |
+| < 2.0 | :x: |
 
 Fixes are released as a new version of each supported line; upgrade to it.
 

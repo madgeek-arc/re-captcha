@@ -1,7 +1,5 @@
 # reCAPTCHA Spring Integration — Security model
 
-Describes version `2.0.0-SNAPSHOT`.
-
 ## What the library protects
 
 `@ReCaptcha` adds bot mitigation to individual methods. It is not authentication or authorisation and
